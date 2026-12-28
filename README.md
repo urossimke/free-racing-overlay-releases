@@ -6,7 +6,7 @@ FreeRacingOverlay puts what you need on top of the game: who is around you, how 
 
 **[Download FreeRacingOverlay](../../releases/latest)** · **Windows only** (10 & 11, 64-bit) · Free · No account
 
-<p align="center"><img src="images/overview.png" alt="All widgets on one screen"><br><sub>All thirteen widgets at once, to show them; on your screen only the ones you choose. The track is drawn, the drivers are invented.</sub></p>
+<p align="center"><img src="images/overview.jpg" alt="All widgets on one screen"><br><sub>All thirteen widgets at once, to show them; on your screen only the ones you choose. The track is drawn, the drivers are invented.</sub></p>
 
 > [!WARNING]
 > **Disclaimer.** FreeRacingOverlay was created with the help of generative AI. It is provided "as is", without warranty
