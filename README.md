@@ -4,7 +4,7 @@
 
 FreeRacingOverlay puts what you need on top of the game: who is around you, how far your fuel lasts, who is about to lap you. You choose the widgets, where they stand and what they show.
 
-**[Download FreeRacingOverlay](../../releases/latest)** · **Windows only** (10 & 11, 64-bit) · Free · No account
+**[Download FreeRacingOverlay](../../releases/latest)** · **[Join our Discord](https://discord.gg/3bP2HA49uY)** · **Windows only** (10 & 11, 64-bit) · Free · No account
 
 <p align="center"><img src="images/overview.jpg" alt="All widgets on one screen"><br><sub>All thirteen widgets at once, to show them; on your screen only the ones you choose. The track is drawn, the drivers are invented.</sub></p>
 
@@ -14,7 +14,7 @@ FreeRacingOverlay puts what you need on top of the game: who is around you, how 
 > install and use it entirely at your own risk. By downloading, installing or using it you accept the
 > [End User Licence Agreement](LICENSE); the installer asks you to accept it before anything is installed.
 
-> **Early preview.** We are still checking everything in real races. [Bug reports and ideas](../../issues/new/choose) are welcome.
+> **Early preview.** We are still checking everything in real races. [Bug reports and ideas on Discord](https://discord.gg/3bP2HA49uY) are welcome.
 
 <p align="center"><a href="https://ko-fi.com/E1S02D17RV"><img height="36" src="https://storage.ko-fi.com/cdn/kofi6.png?v=6" alt="Buy Me a Coffee at ko-fi.com"></a></p>
 
@@ -78,8 +78,16 @@ To update, install the new version over the old one. Your settings are kept.
 ## Privacy
 Your settings stay on your PC. The app sends nothing anywhere. The stream page can be opened only from your own PC.
 
-## Bugs and ideas
-[Open an issue](../../issues/new/choose). Tell us the version, the widget, the car and the track; a screenshot helps.
+## Community, bugs and ideas
+**[Join our Discord](https://discord.gg/3bP2HA49uY)**: everything happens there.
+
+| You want to | On Discord |
+|---|---|
+| **Report a bug** | press **Report a bug** in the welcome channel, or type `/bug`. Tell us the version, the widget, the car and the track; a screenshot helps |
+| **Suggest an idea** | press **Suggest an idea**, or type `/idea` |
+| **Get help** | ask in the help channel |
+
+We do not use GitHub issues.
 
 ## Support
 FreeRacingOverlay is free and stays free. If you like it, you can buy me a coffee.

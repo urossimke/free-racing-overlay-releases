@@ -1,1 +1,11 @@
-blank_issues_enabled: true
+blank_issues_enabled: false
+contact_links:
+  - name: Report a bug
+    url: https://discord.gg/3bP2HA49uY
+    about: On our Discord, with the Report a bug button or /bug
+  - name: Suggest an idea
+    url: https://discord.gg/3bP2HA49uY
+    about: On our Discord, with the Suggest an idea button or /idea
+  - name: Get help or say hello
+    url: https://discord.gg/3bP2HA49uY
+    about: Join the community on Discord
