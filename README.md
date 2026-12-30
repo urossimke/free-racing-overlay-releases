@@ -49,16 +49,16 @@ Templates keep different setups, for example one for sprints and one for enduran
 
 <p align="center"><img src="images/app-1-overlays.png" width="400" alt="Overlay settings: templates and widgets"> <img src="images/app-2-widget.png" width="400" alt="Settings of one widget with a live preview"></p>
 
-- **Place them by hand:** press `Ctrl+Alt+M`, drag, pull a corner to resize. They stick to edges and to each other.
+- **Place them by hand:** press `Ctrl+Shift+M`, drag, pull a corner to resize. They stick to edges and to each other.
 - **Different monitors:** places are kept for each set of monitors.
 - **Text size** for all widgets, light and dark theme, and palettes for colour-blind drivers.
 - **Nine languages:** English, German, Spanish, French, Italian, Portuguese, Dutch, Polish and Slovenian. Translations are new: tell us what sounds wrong.
 
 | Shortcut | Action |
 |---|---|
-| `Ctrl+Alt+W` | show all widgets now |
-| `Ctrl+Alt+M` | move and resize |
-| `Ctrl+Alt+H` | hide all widgets |
+| `Ctrl+Shift+W` | show all widgets now |
+| `Ctrl+Shift+M` | move and resize |
+| `Ctrl+Shift+H` | hide all widgets |
 
 ## For streamers
 One browser source for OBS or Streamlabs holds all widgets, with a transparent background. Arrange them on their own canvas: the stream can look different from your screen. **Setup cover** puts a picture over the stream while your garage screen is open.
