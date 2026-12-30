@@ -1,10 +1,10 @@
 <p align="center"><img src="images/logo.png" alt="FreeRacingOverlay" width="420"></p>
 
-<p align="center"><b>Free, light overlays for iRacing. Every widget, every setting, no account, no ads.</b></p>
+<p align="center"><b>Light overlays for iRacing. All features, free forever. No account, no ads.</b></p>
 
 FreeRacingOverlay puts what you need on top of the game: who is around you, how far your fuel lasts, who is about to lap you. You choose the widgets, where they stand and what they show.
 
-**[Download FreeRacingOverlay](../../releases/latest)** · **[Join our Discord](https://discord.gg/3bP2HA49uY)** · **Windows only** (10 & 11, 64-bit) · Free · No account
+**[Download FreeRacingOverlay](../../releases/latest)** · **[Website](https://freeracingoverlay.com)** · **[Join our Discord](https://discord.gg/3bP2HA49uY)** · **Windows only** (10 & 11, 64-bit) · Free · No account
 
 <p align="center"><img src="images/overview.jpg" alt="All widgets on one screen"><br><sub>All thirteen widgets at once, to show them; on your screen only the ones you choose. The track is drawn, the drivers are invented.</sub></p>
 
@@ -19,7 +19,7 @@ FreeRacingOverlay puts what you need on top of the game: who is around you, how 
 <p align="center"><a href="https://ko-fi.com/E1S02D17RV"><img height="36" src="https://storage.ko-fi.com/cdn/kofi6.png?v=6" alt="Buy Me a Coffee at ko-fi.com"></a></p>
 
 ## Why this one
-- **Always free.** No paid version, no locked settings, no account, no ads.
+- **All features, free forever.** No paid version, no locked settings, no account, no ads.
 - **Light.** A small program draws the widgets and only draws what changed. The settings window can be closed while you drive.
 - **Yours.** Every colour, column and value can be changed, moved or switched off. A short Quick setup for each widget, everything else under Advanced, and a search that finds any setting.
 
@@ -90,7 +90,7 @@ Your settings stay on your PC. The app sends nothing anywhere. The stream page c
 We do not use GitHub issues.
 
 ## Support
-FreeRacingOverlay is free and stays free. If you like it, you can buy me a coffee.
+All features are free, forever. If you like it, you can buy me a coffee.
 
 <a href="https://ko-fi.com/E1S02D17RV"><img height="36" src="https://storage.ko-fi.com/cdn/kofi6.png?v=6" alt="Buy Me a Coffee at ko-fi.com"></a>
 
